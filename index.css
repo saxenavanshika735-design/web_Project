@@ -1,0 +1,25 @@
+
+*{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+h1{
+    background-color: aqua;
+    font-size: 80px;
+    color: brown;
+    background-image: url(download.jpeg);
+
+}
+.a{
+    background-color: red;
+
+    border-radius: 50px;
+    
+}
+#aa{
+    background-color: blue;
+}
+body{
+    background-image: url(download.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+background-size:cover;}
