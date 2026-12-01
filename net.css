@@ -1,0 +1,150 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #380504, #d52e2e);
+    background-repeat: no-repeat;
+}
+.header{
+    text-align: 20px;
+    margin-left: 20px;
+}
+.info{
+    color: white;
+    font-size: 30px;
+    text-align: center;
+}
+.a{
+    text-align: center;
+    font-size: 15px;
+    color: rgb(13, 177, 49);
+}
+.emailbox{
+    text-align: center;
+}
+.continue{
+    background-color: red;
+    color: black;
+    margin-left: 480px;
+}
+.help{
+    font-size: 15px;
+    text-align: left;
+    
+}
+input{
+    margin-left: 450px;
+    width: 120px;
+    height: 20px;
+}
+.help{
+    font-size: 17px;
+
+}
+.page{
+    color: white;
+    font-size: 14px;
+}
+.box{
+    font-size: medium;
+    color: aqua;
+    display: flex;
+    display: inline-block;
+    margin: 40px;
+    text-align: center;
+    }
+
+.start{
+     background-color: brown;
+     margin-left: 75px;
+     margin-right: 75px;
+
+     }
+
+.login{
+    color: darkkhaki;
+    font-size: 25px;
+    text-align: center;
+}
+
+ */
+
+.div1{
+    background-color: rgb(118, 29, 29);
+    width: 600px;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.div2{
+    background-color: rgb(82, 105, 61);
+    width: 500px;
+    height: 450px;
+    padding: 20px;
+    text-align: center;
+}
+
+.div3{
+    background-color: rgba(209, 177, 19, 0.655);
+    margin-top: 20px;
+    padding: 15px;
+    width: 470px;
+    height: 275px;
+    margin-left: 7px;
+    
+    
+    
+}
+.start{
+    font-size: 15px;
+}
+.name{
+    font-size: medium;
+    margin-right: 255px;
+    
+}
+.pswrd{
+    font-size:medium ;
+    margin-right: 245px;
+    
+
+}
+.place{
+    margin-right: 20px;
+    margin-right: 200px;
+}
+.place1{
+    margin-right: 200px;
+}
+
+
+.remember{
+    text-align: left;
+    margin-top: 10px;
+    margin-right: 40px;
+}
+.remember{
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    margin-left: 12px;
+}
+.btn{
+    background-color: red;
+    margin-right: 380px;
+    width: 45px;
+    text-align: center;
+    margin-left: 195px;
+}
+.forget{
+    margin-left: 350px;
+}
+
+
+
